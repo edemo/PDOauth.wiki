@@ -1,3 +1,5 @@
+ez kicsit szétesett.....
+
 1. Assurance irányító testület felépítése ,  működése , jogosítványai
 
 Létszám:   
