@@ -1,1 +1,1 @@
-Welcome to the PDOauth wiki!
+Welcome to the SSO documentation  wiki!
